@@ -1,23 +1,16 @@
-# Analog Filter Designer (SP01)
+# Analog Filter Designer
 
-Web app that designs analog filters and suggests RLC component values.
+Design low-pass, high-pass, band-pass, and band-stop analog filters in Streamlit using Butterworth, Chebyshev I, or Bessel approximations.
 
-- Types: low-pass, high-pass, band-pass, band-stop
-- Approximations: Butterworth, Chebyshev I, Bessel
-- Input: order and cutoff, or passband/stopband specs (the app finds the minimum order)
-- Output: Bode magnitude and phase, pole-zero plot, LC ladder values (CSV download)
+Choose a prototype order from 1 to 10 and enter the cutoff frequencies in Hz, or enter passband and stopband edges and attenuation limits in dB to find the minimum order that meets them.
 
-## Run
+Set the source resistance to generate an ideal LC ladder and its load resistance. The magnitude plot compares the circuit response with the transfer function. You can also inspect the phase, poles, and zeros, view the circuit diagram, and download component values as a CSV.
 
-    pip install -r requirements.txt
-    streamlit run app.py
+## Run locally
 
-## Test
+```bash
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
 
-    python test_filters.py
-
-## Files
-
-- `app.py`: user interface (Streamlit)
-- `filters.py`: filter design, order calculation and ladder values
-- `test_filters.py`: checks against SciPy, and the ladder circuit against the transfer function
+Run `python test_filters.py` to check the filter designs against SciPy, compare ladder and transfer-function responses, and verify order selection.
