@@ -15,15 +15,15 @@ import filters as fl
 st.set_page_config(page_title="Analog Filter Designer", layout="wide")
 # Fit everything on one screen: less padding, and plot heights tied to the window height.
 st.markdown("""<style>
-header[data-testid="stHeader"] {height: 0; min-height: 0; overflow: visible; background: none;}
-.block-container {padding: 0.8rem 1.2rem 0 1.2rem; max-width: 100%;}
+header[data-testid="stHeader"] {height: 2.4rem; min-height: 0; background: none;}
+.block-container {padding: 2.4rem 1.2rem 0 1.2rem; max-width: 100%;}
 [data-testid="stSidebarHeader"] {height: 1.6rem; min-height: 0; padding: 0; margin: 0;}
 [data-testid="stSidebarUserContent"] {padding: 0 1rem 0.5rem 1rem;}
 [data-testid="stVerticalBlock"] {gap: 0.45rem;}
 [data-testid="stMetricValue"] {font-size: 1.25rem;}
 [data-testid="stMetric"] {padding: 0;}
-.st-key-plots img {max-height: 44vh; object-fit: contain;}
-.st-key-circuit img {max-height: 29vh; object-fit: contain;}
+.st-key-plots img {max-height: 42vh; object-fit: contain;}
+.st-key-circuit img {max-height: 27vh; object-fit: contain;}
 </style>""", unsafe_allow_html=True)
 
 # ---------------- inputs ----------------
